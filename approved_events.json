@@ -1,45 +1,6 @@
 [
   {
-    "id": "b549163b30a8",
-    "title": "The Pike \u2013 Small Business Saturday",
-    "date": "2026-11-28",
-    "time": "9:00am - 3:00pm",
-    "location": "2597 Columbia PikeArlington,Virginia22204",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/the-pike-small-business-saturday-101225/",
-    "category": "other"
-  },
-  {
-    "id": "dfe306275a94",
-    "title": "Introduce your little one to Richard Scarry\u2019s Busy Town at the READ Book Nook Bo",
-    "date": "2026-11-28",
-    "time": "10:00am - 5:00pm",
-    "location": "4238 Wilson BoulevardArlington ,Virginia22203",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/introduce-your-little-one-to-richard-scarrys-busy-town-at-the-read-book-nook-bo-100680/",
-    "category": "other"
-  },
-  {
-    "id": "8c109ad3f1a8",
-    "title": "St. Andrew\u2019s Episcopal Church Christmas Tree Sales & Makers Market",
-    "date": "2026-11-28",
-    "time": "1:00pm - 5:00pm",
-    "location": "4000 Lorcom LaneArlington,Virginia22207",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/st-andrews-episcopal-church-christmas-tree-sales-makers-market-101175/",
-    "category": "other"
-  },
-  {
-    "id": "d2c0b7c6dd24",
+    "id": "1da53d4c0863",
     "title": "Museum Store Sunday at the Arlington Historical Museum",
     "date": "2026-11-29",
     "time": "1:00pm - 4:00pm",
@@ -494,6 +455,19 @@
     "category": "other"
   },
   {
+    "id": "aae4c740d61c",
+    "title": "The Fred Schnider Gallery presents: \u2018Artist Talk\u2019 with Emily Fussner.",
+    "date": "2026-12-05",
+    "time": "4:00pm - 6:00pm",
+    "location": "888 N.Quincy St. (street entrnace)Arlington,Virginia22203",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/the-fred-schnider-gallery-presents-artist-talk-with-emily-fussner-101315/",
+    "category": "other"
+  },
+  {
     "id": "37ff43adc3fa",
     "title": "Arlington Reads: B. Dylan Hollis",
     "date": "2026-12-05",
@@ -647,6 +621,32 @@
     "ageRange": "all ages",
     "cost": "Free",
     "url": "https://www.arlnow.com/events/free-virtual-home-buying-workshop-buy-with-confidence-101022/",
+    "category": "other"
+  },
+  {
+    "id": "e15d831fc6b6",
+    "title": "Scams: Prevention and Response",
+    "date": "2026-12-09",
+    "time": "11:00am - 12:00pm",
+    "location": "735 18th St SArlington,Virginia22202",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/scams-prevention-and-response-100804/",
+    "category": "other"
+  },
+  {
+    "id": "4560814ea481",
+    "title": "Romance Novel Book Swap",
+    "date": "2026-12-09",
+    "time": "6:00pm - 8:00pm",
+    "location": "735 18 St SArlington,Virginia22202",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/romance-novel-book-swap-100805/",
     "category": "other"
   }
 ]
