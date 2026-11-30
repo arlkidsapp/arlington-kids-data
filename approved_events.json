@@ -1,19 +1,6 @@
 [
   {
-    "id": "1da53d4c0863",
-    "title": "Museum Store Sunday at the Arlington Historical Museum",
-    "date": "2026-11-29",
-    "time": "1:00pm - 4:00pm",
-    "location": "1805 S Arlington Ridge RdArlington,Virginia22202",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/museum-store-sunday-at-the-arlington-historical-museum-100860/",
-    "category": "other"
-  },
-  {
-    "id": "713bc8e94428",
+    "id": "72dc9bbd0e97",
     "title": "Reboot Hour: HANDOFF | Holiday Upgrades & e-Waste",
     "date": "2026-11-30",
     "time": "5:30pm - 7:30pm",
@@ -26,7 +13,7 @@
     "category": "other"
   },
   {
-    "id": "0b7a15fbe1f2",
+    "id": "711d37d51bcb",
     "title": "Toys for Tots Frequent Traveler Happy Hour",
     "date": "2026-11-30",
     "time": "6:00pm - 9:00pm",
@@ -39,7 +26,7 @@
     "category": "other"
   },
   {
-    "id": "434c602742cb",
+    "id": "bb6ef67aa98d",
     "title": "Award-winning E. Lynn Harris \u201cBEHIND THE MASK: INVISIBLE LIFE (THE MUSICAL) |DMV",
     "date": "2026-11-30",
     "time": "7:00pm - 9:00pm",
@@ -634,6 +621,19 @@
     "ageRange": "all ages",
     "cost": "Free",
     "url": "https://www.arlnow.com/events/scams-prevention-and-response-100804/",
+    "category": "other"
+  },
+  {
+    "id": "d33abdd5c1c0",
+    "title": "Compassion Behind Bars: A Conversation with Arlington\u2019s Jail Librarian",
+    "date": "2026-12-09",
+    "time": "12:00pm - 1:00pm",
+    "location": "2100 Clarendon BlvdArlington,Virginia22201",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/compassion-behind-bars-a-conversation-with-arlingtons-jail-librarian-101351/",
     "category": "other"
   },
   {
