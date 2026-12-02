@@ -1,110 +1,6 @@
 [
   {
-    "id": "72dc9bbd0e97",
-    "title": "Reboot Hour: HANDOFF | Holiday Upgrades & e-Waste",
-    "date": "2026-11-30",
-    "time": "5:30pm - 7:30pm",
-    "location": "2300 Clarendon BlvdArlington,Virginia22201",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/reboot-hour-handoff-holiday-upgrades-e-waste-101301/",
-    "category": "other"
-  },
-  {
-    "id": "711d37d51bcb",
-    "title": "Toys for Tots Frequent Traveler Happy Hour",
-    "date": "2026-11-30",
-    "time": "6:00pm - 9:00pm",
-    "location": "3100 Clarendon Blvd.Arlington,Virginia22201",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/toys-for-tots-frequent-traveler-happy-hour-101295/",
-    "category": "other"
-  },
-  {
-    "id": "bb6ef67aa98d",
-    "title": "Award-winning E. Lynn Harris \u201cBEHIND THE MASK: INVISIBLE LIFE (THE MUSICAL) |DMV",
-    "date": "2026-11-30",
-    "time": "7:00pm - 9:00pm",
-    "location": "620 T St NW,Washington,District Of Columbia20001",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/award-winning-e-lynn-harris-behind-the-mask-invisible-life-the-musical-dmv-101000/",
-    "category": "other"
-  },
-  {
-    "id": "156cf25701bf",
-    "title": "Barre3 Arlington",
-    "date": "2026-12-01",
-    "time": "12:00pm - 1:00pm",
-    "location": "3351 Fairfax DrArlington,Virginia22201",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/barre3-arlington-101148/",
-    "category": "other"
-  },
-  {
-    "id": "add2a09a855f",
-    "title": "Community Volunteer Reading Night",
-    "date": "2026-12-01",
-    "time": "5:00pm - 6:00pm",
-    "location": "909 S Dinwiddie St 3rd FloorArlington,Virginia22204",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/community-volunteer-reading-night-28051/",
-    "category": "other"
-  },
-  {
-    "id": "77511139f093",
-    "title": "City of Fall Church\u2019s Winter Wonderland at Founders Row",
-    "date": "2026-12-01",
-    "time": "5:30pm - 7:30pm",
-    "location": "109 Founders AvenueFalls Church,Virginia22046",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/city-of-fall-churchs-winter-wonderland-at-founders-row-101080/",
-    "category": "other"
-  },
-  {
-    "id": "49d3cb4d49b1",
-    "title": "Knit Kindness",
-    "date": "2026-12-01",
-    "time": "5:30pm - 7:00pm",
-    "location": "3351 Fairfax DrArlington,Virginia22201",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/knit-kindness-101149/",
-    "category": "other"
-  },
-  {
-    "id": "92b99954f3dc",
-    "title": "Sustainability for the Holidays",
-    "date": "2026-12-01",
-    "time": "6:30pm - 7:30pm",
-    "location": "2100 Clarendon BlvdArlington,Virginia22201",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/sustainability-for-the-holidays-100679/",
-    "category": "other"
-  },
-  {
-    "id": "8fc4c6302cd1",
+    "id": "f136c6371812",
     "title": "Storytime",
     "date": "2026-12-02",
     "time": "10:30am - 11:15am",
@@ -117,7 +13,7 @@
     "category": "other"
   },
   {
-    "id": "44888aa92e45",
+    "id": "25473e9a4650",
     "title": "Rock Spring Recital Series: Choirs Christmas Concert",
     "date": "2026-12-02",
     "time": "3:00pm - 4:15pm",
@@ -130,7 +26,7 @@
     "category": "other"
   },
   {
-    "id": "d773919fcf16",
+    "id": "c8a8d7eae431",
     "title": "Light Up Clarendon",
     "date": "2026-12-02",
     "time": "4:00pm - 7:00pm",
@@ -143,7 +39,7 @@
     "category": "other"
   },
   {
-    "id": "b0756cb0e33a",
+    "id": "2cb1284e04cf",
     "title": "Sound Bath",
     "date": "2026-12-02",
     "time": "6:00pm - 7:00pm",
@@ -231,6 +127,32 @@
     "ageRange": "all ages",
     "cost": "Free",
     "url": "https://www.arlnow.com/events/video-game-social-101154/",
+    "category": "other"
+  },
+  {
+    "id": "ac222b6fce1e",
+    "title": "Arlington Author Hildie Block at One More Page Books!",
+    "date": "2026-12-03",
+    "time": "7:00pm - 8:00pm",
+    "location": "2200 N Westmoreland StreetArlington,Virginia22213",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/arlington-author-hildie-block-at-one-more-page-books-101364/",
+    "category": "other"
+  },
+  {
+    "id": "6936cb1d640a",
+    "title": "Celebrating the Release of PANTRY with Hildie Block",
+    "date": "2026-12-03",
+    "time": "7:00pm - 8:00pm",
+    "location": "2200 N Westmoreland StArlington,Virginia22213",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/celebrating-the-release-of-pantry-with-hildie-block-101376/",
     "category": "other"
   },
   {
@@ -377,6 +299,19 @@
     "category": "other"
   },
   {
+    "id": "23e936b40f45",
+    "title": "Handmade for the Holidays",
+    "date": "2026-12-05",
+    "time": "11:00am - 2:00pm",
+    "location": "9518 Workhouse WayLorton ,Virginia22079",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/handmade-for-the-holidays-101355/",
+    "category": "other"
+  },
+  {
     "id": "dcafeb9ac546",
     "title": "Cooking Utensils Swap",
     "date": "2026-12-05",
@@ -507,6 +442,19 @@
     "category": "other"
   },
   {
+    "id": "1c73c8ede3aa",
+    "title": "Yoga + Strength Postural Reset",
+    "date": "2026-12-06",
+    "time": "10:00am - 12:00pm",
+    "location": "1058 S. Walter Reed DriveArlington,Virginia22204",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/yoga-strength-postural-reset-101359/",
+    "category": "other"
+  },
+  {
     "id": "652de467f168",
     "title": "Holiday Gift and Craft Show \u2013 City of Falls Church",
     "date": "2026-12-06",
@@ -546,6 +494,19 @@
     "category": "other"
   },
   {
+    "id": "5e7c94e87c18",
+    "title": "Cherrydale UMC\u2019s Annual Living Nativity",
+    "date": "2026-12-06",
+    "time": "5:00pm - 7:00pm",
+    "location": "3701 Lorcom LaneArlington,Virginia22201",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/cherrydale-umcs-annual-living-nativity-101381/",
+    "category": "other"
+  },
+  {
     "id": "e91e09316207",
     "title": "Byzantio Adult Greek Dance Workshop",
     "date": "2026-12-06",
@@ -582,6 +543,19 @@
     "ageRange": "all ages",
     "cost": "Free",
     "url": "https://www.arlnow.com/events/kurt-metzger-22074/",
+    "category": "other"
+  },
+  {
+    "id": "84e450efbe7c",
+    "title": "After-Hours Sip & Shop with Pop-up Vendor Styled by Jenn",
+    "date": "2026-12-08",
+    "time": "5:00pm - 8:00pm",
+    "location": "2200 N Westmoreland StArlington,Virginia22213",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/after-hours-sip-shop-with-pop-up-vendor-styled-by-jenn-101377/",
     "category": "other"
   },
   {
@@ -647,6 +621,32 @@
     "ageRange": "all ages",
     "cost": "Free",
     "url": "https://www.arlnow.com/events/romance-novel-book-swap-100805/",
+    "category": "other"
+  },
+  {
+    "id": "7b77fee43917",
+    "title": "Richard Bell: VA250 Author Talk",
+    "date": "2026-12-09",
+    "time": "6:30pm - 7:30pm",
+    "location": "120 N. Virginia Ave.Falls Church,Virginia22180",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/richard-bell-va250-author-talk-101156/",
+    "category": "other"
+  },
+  {
+    "id": "047a9d68a162",
+    "title": "Becoming More Askable Workshop",
+    "date": "2026-12-10",
+    "time": "10:00am - 1:00pm",
+    "location": "Arlington, VA",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/becoming-more-askable-workshop-100317/",
     "category": "other"
   }
 ]
