@@ -1,58 +1,6 @@
 [
   {
-    "id": "f136c6371812",
-    "title": "Storytime",
-    "date": "2026-12-02",
-    "time": "10:30am - 11:15am",
-    "location": "3351 Fairfax DrArlington,Virginia22201",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/storytime-101150/",
-    "category": "other"
-  },
-  {
-    "id": "25473e9a4650",
-    "title": "Rock Spring Recital Series: Choirs Christmas Concert",
-    "date": "2026-12-02",
-    "time": "3:00pm - 4:15pm",
-    "location": "5010 Little Falls RdArlington,Virginia22207",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/rock-spring-recital-series-choirs-christmas-concert-101066/",
-    "category": "other"
-  },
-  {
-    "id": "c8a8d7eae431",
-    "title": "Light Up Clarendon",
-    "date": "2026-12-02",
-    "time": "4:00pm - 7:00pm",
-    "location": "3100 Wilson BlvdArlington,Virginia22201",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/light-up-clarendon-100718/",
-    "category": "other"
-  },
-  {
-    "id": "2cb1284e04cf",
-    "title": "Sound Bath",
-    "date": "2026-12-02",
-    "time": "6:00pm - 7:00pm",
-    "location": "3351 Fairfax DrArlington,Virginia22201",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/sound-bath-101151/",
-    "category": "other"
-  },
-  {
-    "id": "c850ac2071b3",
+    "id": "cdb4987cdc01",
     "title": "Study Hall",
     "date": "2026-12-03",
     "time": "1:00pm - 2:30pm",
@@ -65,7 +13,7 @@
     "category": "other"
   },
   {
-    "id": "3bda160859e3",
+    "id": "52f727c0f29d",
     "title": "NAMI Talks- Caring for the Caregiver: Self-Care for Family Caregivers and Senior",
     "date": "2026-12-03",
     "time": "3:00pm - 4:00pm",
@@ -78,7 +26,7 @@
     "category": "other"
   },
   {
-    "id": "0c51b273a7cb",
+    "id": "7964c5c9783f",
     "title": "MoCA on the Move: Drip Paint a Festive Ornament",
     "date": "2026-12-03",
     "time": "5:00pm - 7:00pm",
@@ -91,7 +39,7 @@
     "category": "other"
   },
   {
-    "id": "6174154e01d2",
+    "id": "92889c69a607",
     "title": "Small Works",
     "date": "2026-12-03",
     "time": "5:00pm - 7:00pm",
@@ -104,7 +52,7 @@
     "category": "other"
   },
   {
-    "id": "37b474796383",
+    "id": "6782a4607171",
     "title": "Rosslyn Cheer 2026: Light the Plaza",
     "date": "2026-12-03",
     "time": "5:00pm - 7:00pm",
@@ -117,7 +65,7 @@
     "category": "other"
   },
   {
-    "id": "fab55f7796cf",
+    "id": "a18268586238",
     "title": "Video Game Social",
     "date": "2026-12-03",
     "time": "6:00pm - 7:00pm",
@@ -130,7 +78,7 @@
     "category": "other"
   },
   {
-    "id": "ac222b6fce1e",
+    "id": "c64eaadb79d2",
     "title": "Arlington Author Hildie Block at One More Page Books!",
     "date": "2026-12-03",
     "time": "7:00pm - 8:00pm",
@@ -143,7 +91,7 @@
     "category": "other"
   },
   {
-    "id": "6936cb1d640a",
+    "id": "f5fc1aa0f132",
     "title": "Celebrating the Release of PANTRY with Hildie Block",
     "date": "2026-12-03",
     "time": "7:00pm - 8:00pm",
@@ -169,8 +117,8 @@
     "category": "other"
   },
   {
-    "id": "7dbdaa46175d",
-    "title": "Historic Downtown Manassas Celebrates a Weekend of Holiday Magic with Santa Ligh",
+    "id": "c5b57077f607",
+    "title": "Historic Downtown Manassas Celebrates a Weekend of Holiday Magic",
     "date": "2026-12-04",
     "time": "4:00pm - 8:00pm",
     "location": "9431 West StreetManassas,Virginia20110",
@@ -647,6 +595,58 @@
     "ageRange": "all ages",
     "cost": "Free",
     "url": "https://www.arlnow.com/events/becoming-more-askable-workshop-100317/",
+    "category": "other"
+  },
+  {
+    "id": "4304c2ae43d3",
+    "title": "MoCA on the Move: Printed Holiday Cards",
+    "date": "2026-12-10",
+    "time": "5:00pm - 7:00pm",
+    "location": "525 14th St S.Arlington,Virginia22202",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/moca-on-the-move-printed-holiday-cards-100361/",
+    "category": "other"
+  },
+  {
+    "id": "3b740b4eca50",
+    "title": "Menorah Lighting at National Landing \u2013 Met Park at Amazon HQ2",
+    "date": "2026-12-10",
+    "time": "5:30pm - 6:30pm",
+    "location": "1330 S Fair Street22202,Virginia22202",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/menorah-lighting-at-national-landing-met-park-at-amazon-hq2-101361/",
+    "category": "other"
+  },
+  {
+    "id": "af1d087a54b0",
+    "title": "Pre-Legislative Town Hall",
+    "date": "2026-12-10",
+    "time": "6:30pm - 8:30pm",
+    "location": "2100 Clarendon Blvd.Arlington,Virginia22201",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/pre-legislative-town-hall-101430/",
+    "category": "other"
+  },
+  {
+    "id": "83b776bc6cb5",
+    "title": "Art Night: Collage Night, BYOB at Art House 7",
+    "date": "2026-12-10",
+    "time": "7:00pm - 9:00pm",
+    "location": "5537 Langston Blvd.Arlington,Virginia22207",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/art-night-collage-night-byob-at-art-house-7-27673/",
     "category": "other"
   }
 ]
