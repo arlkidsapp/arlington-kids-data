@@ -1,110 +1,6 @@
 [
   {
-    "id": "cdb4987cdc01",
-    "title": "Study Hall",
-    "date": "2026-12-03",
-    "time": "1:00pm - 2:30pm",
-    "location": "3351 Fairfax DrArlington,Virginia22201",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/study-hall-101153/",
-    "category": "other"
-  },
-  {
-    "id": "52f727c0f29d",
-    "title": "NAMI Talks- Caring for the Caregiver: Self-Care for Family Caregivers and Senior",
-    "date": "2026-12-03",
-    "time": "3:00pm - 4:00pm",
-    "location": "Arlington, VA",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/nami-talks-caring-for-the-caregiver-self-care-for-family-caregivers-and-senior-101143/",
-    "category": "other"
-  },
-  {
-    "id": "7964c5c9783f",
-    "title": "MoCA on the Move: Drip Paint a Festive Ornament",
-    "date": "2026-12-03",
-    "time": "5:00pm - 7:00pm",
-    "location": "525 14th St S.Arlington,Virginia22202",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/moca-on-the-move-drip-paint-a-festive-ornament-100359/",
-    "category": "other"
-  },
-  {
-    "id": "92889c69a607",
-    "title": "Small Works",
-    "date": "2026-12-03",
-    "time": "5:00pm - 7:00pm",
-    "location": "2700 Clarendon Boulevard, Suite R330Arlington,Virginia22201",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/small-works-100559/",
-    "category": "other"
-  },
-  {
-    "id": "6782a4607171",
-    "title": "Rosslyn Cheer 2026: Light the Plaza",
-    "date": "2026-12-03",
-    "time": "5:00pm - 7:00pm",
-    "location": "1800 N Lynn StArlington,Virginia22209",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/rosslyn-cheer-2026-light-the-plaza-101089/",
-    "category": "other"
-  },
-  {
-    "id": "a18268586238",
-    "title": "Video Game Social",
-    "date": "2026-12-03",
-    "time": "6:00pm - 7:00pm",
-    "location": "3351 Fairfax DrArlington,Virginia22201",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/video-game-social-101154/",
-    "category": "other"
-  },
-  {
-    "id": "c64eaadb79d2",
-    "title": "Arlington Author Hildie Block at One More Page Books!",
-    "date": "2026-12-03",
-    "time": "7:00pm - 8:00pm",
-    "location": "2200 N Westmoreland StreetArlington,Virginia22213",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/arlington-author-hildie-block-at-one-more-page-books-101364/",
-    "category": "other"
-  },
-  {
-    "id": "f5fc1aa0f132",
-    "title": "Celebrating the Release of PANTRY with Hildie Block",
-    "date": "2026-12-03",
-    "time": "7:00pm - 8:00pm",
-    "location": "2200 N Westmoreland StArlington,Virginia22213",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/celebrating-the-release-of-pantry-with-hildie-block-101376/",
-    "category": "other"
-  },
-  {
-    "id": "a1acefffff50",
+    "id": "22fbbe46cefd",
     "title": "Tour of Dusk in the Dawnland: Assembly 2026",
     "date": "2026-12-04",
     "time": "12:00pm - 1:00pm",
@@ -117,7 +13,7 @@
     "category": "other"
   },
   {
-    "id": "c5b57077f607",
+    "id": "b12638002cd0",
     "title": "Historic Downtown Manassas Celebrates a Weekend of Holiday Magic",
     "date": "2026-12-04",
     "time": "4:00pm - 8:00pm",
@@ -130,7 +26,7 @@
     "category": "other"
   },
   {
-    "id": "2b9a2dcb2784",
+    "id": "2aac9139f337",
     "title": "Rosslyn Cheer 2026: Santa Paws Yappy Hour",
     "date": "2026-12-04",
     "time": "5:00pm - 7:00pm",
@@ -143,7 +39,7 @@
     "category": "other"
   },
   {
-    "id": "11151270bc33",
+    "id": "c66e2166d1df",
     "title": "Local Artist Aidan Leclaire in Concert",
     "date": "2026-12-04",
     "time": "7:00pm - 10:00pm",
@@ -338,6 +234,19 @@
     "category": "other"
   },
   {
+    "id": "9e1d305f1b50",
+    "title": "Westover Village Annual Reindog Parade Holiday Social",
+    "date": "2026-12-05",
+    "time": "5:30pm - 8:30pm",
+    "location": "5873 Washington BlvdArlington ,Virginia22205",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/westover-village-annual-reindog-parade-holiday-social-101458/",
+    "category": "other"
+  },
+  {
     "id": "37ff43adc3fa",
     "title": "Arlington Reads: B. Dylan Hollis",
     "date": "2026-12-05",
@@ -494,6 +403,19 @@
     "category": "other"
   },
   {
+    "id": "2e64a8eb2f2c",
+    "title": "Barcroft AFAC Food Referrals | Barcroft Referencias de Alimentos de AFAC",
+    "date": "2026-12-08",
+    "time": "11:00am - 2:00pm",
+    "location": "1130 S George Mason DrArlington,Virginia22204",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/barcroft-afac-food-referrals-barcroft-referencias-de-alimentos-de-afac-101447/",
+    "category": "other"
+  },
+  {
     "id": "84e450efbe7c",
     "title": "After-Hours Sip & Shop with Pop-up Vendor Styled by Jenn",
     "date": "2026-12-08",
@@ -530,6 +452,19 @@
     "ageRange": "all ages",
     "cost": "Free",
     "url": "https://www.arlnow.com/events/free-virtual-home-buying-workshop-buy-with-confidence-101022/",
+    "category": "other"
+  },
+  {
+    "id": "fb76717ed471",
+    "title": "Free English Classes | Classes de Ingles GRATIS!",
+    "date": "2026-12-08",
+    "time": "7:00pm - 8:30pm",
+    "location": "1120 S George Mason DrArlington,Virginia22204",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/free-english-classes-classes-de-ingles-gratis-101444/",
     "category": "other"
   },
   {
@@ -572,6 +507,19 @@
     "category": "other"
   },
   {
+    "id": "1591359ed242",
+    "title": "Renting in Northern Virginia? Here\u2019s What the New Laws Mean for You",
+    "date": "2026-12-09",
+    "time": "6:00pm - 7:30pm",
+    "location": "4251 S. Campbell AveArlington,Virginia22206",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/renting-in-northern-virginia-heres-what-the-new-laws-mean-for-you-101461/",
+    "category": "other"
+  },
+  {
     "id": "7b77fee43917",
     "title": "Richard Bell: VA250 Author Talk",
     "date": "2026-12-09",
@@ -582,6 +530,19 @@
     "ageRange": "all ages",
     "cost": "Free",
     "url": "https://www.arlnow.com/events/richard-bell-va250-author-talk-101156/",
+    "category": "other"
+  },
+  {
+    "id": "6098207e5265",
+    "title": "For parents of adolescents with ADHD: Family Dynamics & ADHD",
+    "date": "2026-12-09",
+    "time": "6:45pm - 7:45pm",
+    "location": "2190 North Military RdArlington,Virginia22207",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/for-parents-of-adolescents-with-adhd-family-dynamics-adhd-101459/",
     "category": "other"
   },
   {
@@ -647,6 +608,45 @@
     "ageRange": "all ages",
     "cost": "Free",
     "url": "https://www.arlnow.com/events/art-night-collage-night-byob-at-art-house-7-27673/",
+    "category": "other"
+  },
+  {
+    "id": "c6f230d41773",
+    "title": "A Tournament of Wines, Part II: An Exclusive After-hours Tasting and Ranking",
+    "date": "2026-12-10",
+    "time": "7:00pm - 8:00pm",
+    "location": "2200 N Westmoreland StArlington,Virginia22213",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/a-tournament-of-wines-part-ii-an-exclusive-after-hours-tasting-and-ranking-101378/",
+    "category": "other"
+  },
+  {
+    "id": "c55f17e59165",
+    "title": "Miracle on 23rd Street",
+    "date": "2026-12-11",
+    "time": "5:00pm - 8:00pm",
+    "location": "750 23rd Street, SouthArlington,Virginia22202",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/miracle-on-23rd-street-101057/",
+    "category": "other"
+  },
+  {
+    "id": "370b0fc47a72",
+    "title": "DC Starlight Orchestra Plays Holiday Classics!",
+    "date": "2026-12-11",
+    "time": "7:00pm - 8:00pm",
+    "location": "2315 S Grant StArlington,Virginia22202",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/dc-starlight-orchestra-plays-holiday-classics-101306/",
     "category": "other"
   }
 ]
