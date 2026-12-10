@@ -1,73 +1,8 @@
 [
   {
-    "id": "3771351bd453",
-    "title": "Barcroft AFAC Food Referrals | Barcroft Referencias de Alimentos de AFAC",
-    "date": "2026-12-08",
-    "time": "11:00am - 2:00pm",
-    "location": "1130 S George Mason DrArlington,Virginia22204",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/barcroft-afac-food-referrals-barcroft-referencias-de-alimentos-de-afac-101447/",
-    "category": "other"
-  },
-  {
-    "id": "a7f9805018eb",
-    "title": "After-Hours Sip & Shop with Pop-up Vendor Styled by Jenn",
-    "date": "2026-12-08",
-    "time": "5:00pm - 8:00pm",
-    "location": "2200 N Westmoreland StArlington,Virginia22213",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/after-hours-sip-shop-with-pop-up-vendor-styled-by-jenn-101377/",
-    "category": "other"
-  },
-  {
-    "id": "9654dd8a8baf",
-    "title": "Light Up Arlington \u2013 Clarendon Menorah Lighting",
-    "date": "2026-12-08",
-    "time": "6:00pm - 7:00pm",
-    "location": "1307 N Highland StreetArlington,Virginia22201",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/light-up-arlington-clarendon-menorah-lighting-101274/",
-    "category": "other"
-  },
-  {
-    "id": "3f600d85f9f0",
-    "title": "Free Virtual Home Buying Workshop: Buy with Confidence",
-    "date": "2026-12-08",
-    "time": "6:30pm - 7:30pm",
-    "location": "Arlington, VA",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/free-virtual-home-buying-workshop-buy-with-confidence-101022/",
-    "category": "other"
-  },
-  {
-    "id": "90db68f6d7a9",
-    "title": "Free English Classes | Classes de Ingles GRATIS!",
-    "date": "2026-12-08",
-    "time": "7:00pm - 8:30pm",
-    "location": "1120 S George Mason DrArlington,Virginia22204",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/free-english-classes-classes-de-ingles-gratis-101444/",
-    "category": "other"
-  },
-  {
-    "id": "e15d831fc6b6",
+    "id": "082448da0398",
     "title": "Scams: Prevention and Response",
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "time": "11:00am - 12:00pm",
     "location": "735 18th St SArlington,Virginia22202",
     "address": null,
@@ -78,9 +13,9 @@
     "category": "other"
   },
   {
-    "id": "d33abdd5c1c0",
+    "id": "1df250bb3770",
     "title": "Compassion Behind Bars: A Conversation with Arlington\u2019s Jail Librarian",
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "time": "12:00pm - 1:00pm",
     "location": "2100 Clarendon BlvdArlington,Virginia22201",
     "address": null,
@@ -91,9 +26,9 @@
     "category": "other"
   },
   {
-    "id": "4560814ea481",
+    "id": "bb6543c023ac",
     "title": "Romance Novel Book Swap",
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "time": "6:00pm - 8:00pm",
     "location": "735 18 St SArlington,Virginia22202",
     "address": null,
@@ -104,9 +39,9 @@
     "category": "other"
   },
   {
-    "id": "1591359ed242",
+    "id": "ab57c706253f",
     "title": "Renting in Northern Virginia? Here\u2019s What the New Laws Mean for You",
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "time": "6:00pm - 7:30pm",
     "location": "4251 S. Campbell AveArlington,Virginia22206",
     "address": null,
@@ -117,9 +52,9 @@
     "category": "other"
   },
   {
-    "id": "06bf8f3fb440",
+    "id": "b34e519ab786",
     "title": "Board Game Evening for Adults at Westover Library",
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "time": "6:00pm - 8:00pm",
     "location": "1644 McKinley RdArlington,Virginia22205",
     "address": null,
@@ -130,9 +65,9 @@
     "category": "other"
   },
   {
-    "id": "7b77fee43917",
+    "id": "3f5796cf362a",
     "title": "Richard Bell: VA250 Author Talk",
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "time": "6:30pm - 7:30pm",
     "location": "120 N. Virginia Ave.Falls Church,Virginia22180",
     "address": null,
@@ -143,9 +78,9 @@
     "category": "other"
   },
   {
-    "id": "6098207e5265",
+    "id": "7d8830cebb5b",
     "title": "For parents of adolescents with ADHD: Family Dynamics & ADHD",
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "time": "6:45pm - 7:45pm",
     "location": "2190 North Military RdArlington,Virginia22207",
     "address": null,
@@ -403,6 +338,19 @@
     "category": "other"
   },
   {
+    "id": "339efeba4cb9",
+    "title": "WIne Tasting, Opening a 200-pound wheel of Emmentaler and Fondue!",
+    "date": "2026-12-12",
+    "time": "1:00pm - 4:00pm",
+    "location": "4508 Cherry Hill RoadArlington,Virginia22207",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/wine-tasting-opening-a-200-pound-wheel-of-emmentaler-and-fondue-101575/",
+    "category": "other"
+  },
+  {
     "id": "b43a4df7eacb",
     "title": "Get Help with your Genealogy Research!",
     "date": "2026-12-12",
@@ -647,6 +595,58 @@
     "ageRange": "all ages",
     "cost": "Free",
     "url": "https://www.arlnow.com/events/moca-on-the-move-super-size-snowflakes-100362/",
+    "category": "other"
+  },
+  {
+    "id": "a0e2267684e2",
+    "title": "Cybersecurity 101",
+    "date": "2026-12-17",
+    "time": "6:30pm - 7:30pm",
+    "location": "816 South Walter Reed DriveArlington,Virginia22204",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/cybersecurity-101-101543/",
+    "category": "other"
+  },
+  {
+    "id": "698e067f87df",
+    "title": "Art Night: Cross Stitch an Ornament, BYOB at Art House 7",
+    "date": "2026-12-17",
+    "time": "7:00pm - 9:00pm",
+    "location": "5537 Langston Blvd.Arlington,Virginia22207",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/art-night-cross-stitch-an-ornament-byob-at-art-house-7-27674/",
+    "category": "other"
+  },
+  {
+    "id": "d294827fe03e",
+    "title": "Arlington Community Chorus Winter Concert",
+    "date": "2026-12-17",
+    "time": "7:30pm - 9:00pm",
+    "location": "5200 Yorktown Blvd.Arlington,Virginia22207",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/arlington-community-chorus-winter-concert-101473/",
+    "category": "other"
+  },
+  {
+    "id": "28fd1ee015bb",
+    "title": "Artisan Fair \u2013 Vendors Wanted | Feria de Artesan\u00edas \u2013 \u00a1Buscamos Vendedores!",
+    "date": "2026-12-18",
+    "time": "9:30am - 2:30pm",
+    "location": "1120 S George Mason DrArlington,Virginia22204",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/artisan-fair-vendors-wanted-feria-de-artesanias-buscamos-vendedores-101435/",
     "category": "other"
   }
 ]
