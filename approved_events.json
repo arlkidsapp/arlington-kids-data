@@ -1,99 +1,8 @@
 [
   {
-    "id": "082448da0398",
-    "title": "Scams: Prevention and Response",
-    "date": "2026-12-10",
-    "time": "11:00am - 12:00pm",
-    "location": "735 18th St SArlington,Virginia22202",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/scams-prevention-and-response-100804/",
-    "category": "other"
-  },
-  {
-    "id": "1df250bb3770",
-    "title": "Compassion Behind Bars: A Conversation with Arlington\u2019s Jail Librarian",
-    "date": "2026-12-10",
-    "time": "12:00pm - 1:00pm",
-    "location": "2100 Clarendon BlvdArlington,Virginia22201",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/compassion-behind-bars-a-conversation-with-arlingtons-jail-librarian-101351/",
-    "category": "other"
-  },
-  {
-    "id": "bb6543c023ac",
-    "title": "Romance Novel Book Swap",
-    "date": "2026-12-10",
-    "time": "6:00pm - 8:00pm",
-    "location": "735 18 St SArlington,Virginia22202",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/romance-novel-book-swap-100805/",
-    "category": "other"
-  },
-  {
-    "id": "ab57c706253f",
-    "title": "Renting in Northern Virginia? Here\u2019s What the New Laws Mean for You",
-    "date": "2026-12-10",
-    "time": "6:00pm - 7:30pm",
-    "location": "4251 S. Campbell AveArlington,Virginia22206",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/renting-in-northern-virginia-heres-what-the-new-laws-mean-for-you-101461/",
-    "category": "other"
-  },
-  {
-    "id": "b34e519ab786",
-    "title": "Board Game Evening for Adults at Westover Library",
-    "date": "2026-12-10",
-    "time": "6:00pm - 8:00pm",
-    "location": "1644 McKinley RdArlington,Virginia22205",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/board-game-evening-for-adults-at-westover-library-101549/",
-    "category": "other"
-  },
-  {
-    "id": "3f5796cf362a",
-    "title": "Richard Bell: VA250 Author Talk",
-    "date": "2026-12-10",
-    "time": "6:30pm - 7:30pm",
-    "location": "120 N. Virginia Ave.Falls Church,Virginia22180",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/richard-bell-va250-author-talk-101156/",
-    "category": "other"
-  },
-  {
-    "id": "7d8830cebb5b",
-    "title": "For parents of adolescents with ADHD: Family Dynamics & ADHD",
-    "date": "2026-12-10",
-    "time": "6:45pm - 7:45pm",
-    "location": "2190 North Military RdArlington,Virginia22207",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/for-parents-of-adolescents-with-adhd-family-dynamics-adhd-101459/",
-    "category": "other"
-  },
-  {
-    "id": "047a9d68a162",
+    "id": "f4df313ccb7f",
     "title": "Becoming More Askable Workshop",
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "time": "10:00am - 1:00pm",
     "location": "Arlington, VA",
     "address": null,
@@ -104,9 +13,9 @@
     "category": "other"
   },
   {
-    "id": "4304c2ae43d3",
+    "id": "3cf62cbfde36",
     "title": "MoCA on the Move: Printed Holiday Cards",
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "time": "5:00pm - 7:00pm",
     "location": "525 14th St S.Arlington,Virginia22202",
     "address": null,
@@ -117,9 +26,9 @@
     "category": "other"
   },
   {
-    "id": "3b740b4eca50",
+    "id": "95158f6e828c",
     "title": "Menorah Lighting at National Landing \u2013 Met Park at Amazon HQ2",
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "time": "5:30pm - 6:30pm",
     "location": "1330 S Fair Street22202,Virginia22202",
     "address": null,
@@ -130,9 +39,9 @@
     "category": "other"
   },
   {
-    "id": "af1d087a54b0",
+    "id": "4abe68b91a5f",
     "title": "Pre-Legislative Town Hall",
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "time": "6:30pm - 8:30pm",
     "location": "2100 Clarendon Blvd.Arlington,Virginia22201",
     "address": null,
@@ -143,9 +52,9 @@
     "category": "other"
   },
   {
-    "id": "83b776bc6cb5",
+    "id": "3a64dd98c023",
     "title": "Art Night: Collage Night, BYOB at Art House 7",
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "time": "7:00pm - 9:00pm",
     "location": "5537 Langston Blvd.Arlington,Virginia22207",
     "address": null,
@@ -156,9 +65,9 @@
     "category": "other"
   },
   {
-    "id": "c6f230d41773",
+    "id": "5322748b2b4e",
     "title": "A Tournament of Wines, Part II: An Exclusive After-hours Tasting and Ranking",
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "time": "7:00pm - 8:00pm",
     "location": "2200 N Westmoreland StArlington,Virginia22213",
     "address": null,
@@ -257,6 +166,19 @@
     "ageRange": "all ages",
     "cost": "Free",
     "url": "https://www.arlnow.com/events/2nd-annual-army-navy-game-run-100953/",
+    "category": "other"
+  },
+  {
+    "id": "15c3c5477dcf",
+    "title": "Simona Cafe Holiday Market",
+    "date": "2026-12-12",
+    "time": "9:00am - 2:00pm",
+    "location": "2507 Franklin RoadArlington,Virginia22201",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/simona-cafe-holiday-market-101589/",
     "category": "other"
   },
   {
@@ -647,6 +569,84 @@
     "ageRange": "all ages",
     "cost": "Free",
     "url": "https://www.arlnow.com/events/artisan-fair-vendors-wanted-feria-de-artesanias-buscamos-vendedores-101435/",
+    "category": "other"
+  },
+  {
+    "id": "1489bee2314b",
+    "title": "Tour of New South, Ground Truth: Assembly 2026",
+    "date": "2026-12-18",
+    "time": "12:00pm - 1:00pm",
+    "location": "3550 Wilson BlvdArlington,Virginia22201",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/tour-of-new-south-ground-truth-assembly-2026-101060/",
+    "category": "other"
+  },
+  {
+    "id": "151434d61328",
+    "title": "Photo With Santa at Barcroft Apartments | Foto con Santa en Barcroft Apartments",
+    "date": "2026-12-18",
+    "time": "4:00pm - 6:00pm",
+    "location": "1120 S George Mason DrArlington,Virginia22204",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/photo-with-santa-at-barcroft-apartments-foto-con-santa-en-barcroft-apartments-101445/",
+    "category": "other"
+  },
+  {
+    "id": "32e079e35f19",
+    "title": "Wreaths Across America Day",
+    "date": "2026-12-19",
+    "time": "8:00am - 12:00pm",
+    "location": "1 Memorial Ave.Fort Myer,Virginia22211",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/wreaths-across-america-day-101226/",
+    "category": "other"
+  },
+  {
+    "id": "12b0542cdd7f",
+    "title": "Wreaths Across America Day at Columbia Gardens Cemetery",
+    "date": "2026-12-19",
+    "time": "9:00am - 10:30am",
+    "location": "3411 Arlington Blvd.Arlington,Virginia22201",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/wreaths-across-america-day-at-columbia-gardens-cemetery-101070/",
+    "category": "other"
+  },
+  {
+    "id": "3d2dfea796f7",
+    "title": "Barcroft Apartments Artisan Fair | Feria Artesanal de Barcroft Apartments",
+    "date": "2026-12-19",
+    "time": "9:30am - 2:30pm",
+    "location": "1120 S George MasonArlington,Virginia22204",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/barcroft-apartments-artisan-fair-feria-artesanal-de-barcroft-apartments-101449/",
+    "category": "other"
+  },
+  {
+    "id": "51e20f66337a",
+    "title": "Girls on the Block Holiday Market",
+    "date": "2026-12-19",
+    "time": "10:00am - 2:00pm",
+    "location": "5314 Second St NArlington,Virginia22203",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/girls-on-the-block-holiday-market-101587/",
     "category": "other"
   }
 ]
