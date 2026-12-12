@@ -1,86 +1,8 @@
 [
   {
-    "id": "f4df313ccb7f",
-    "title": "Becoming More Askable Workshop",
-    "date": "2026-12-11",
-    "time": "10:00am - 1:00pm",
-    "location": "Arlington, VA",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/becoming-more-askable-workshop-100317/",
-    "category": "other"
-  },
-  {
-    "id": "3cf62cbfde36",
-    "title": "MoCA on the Move: Printed Holiday Cards",
-    "date": "2026-12-11",
-    "time": "5:00pm - 7:00pm",
-    "location": "525 14th St S.Arlington,Virginia22202",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/moca-on-the-move-printed-holiday-cards-100361/",
-    "category": "other"
-  },
-  {
-    "id": "95158f6e828c",
-    "title": "Menorah Lighting at National Landing \u2013 Met Park at Amazon HQ2",
-    "date": "2026-12-11",
-    "time": "5:30pm - 6:30pm",
-    "location": "1330 S Fair Street22202,Virginia22202",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/menorah-lighting-at-national-landing-met-park-at-amazon-hq2-101361/",
-    "category": "other"
-  },
-  {
-    "id": "4abe68b91a5f",
-    "title": "Pre-Legislative Town Hall",
-    "date": "2026-12-11",
-    "time": "6:30pm - 8:30pm",
-    "location": "2100 Clarendon Blvd.Arlington,Virginia22201",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/pre-legislative-town-hall-101430/",
-    "category": "other"
-  },
-  {
-    "id": "3a64dd98c023",
-    "title": "Art Night: Collage Night, BYOB at Art House 7",
-    "date": "2026-12-11",
-    "time": "7:00pm - 9:00pm",
-    "location": "5537 Langston Blvd.Arlington,Virginia22207",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/art-night-collage-night-byob-at-art-house-7-27673/",
-    "category": "other"
-  },
-  {
-    "id": "5322748b2b4e",
-    "title": "A Tournament of Wines, Part II: An Exclusive After-hours Tasting and Ranking",
-    "date": "2026-12-11",
-    "time": "7:00pm - 8:00pm",
-    "location": "2200 N Westmoreland StArlington,Virginia22213",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/a-tournament-of-wines-part-ii-an-exclusive-after-hours-tasting-and-ranking-101378/",
-    "category": "other"
-  },
-  {
-    "id": "c55f17e59165",
+    "id": "0684db3feb42",
     "title": "Miracle on 23rd Street",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "5:00pm - 8:00pm",
     "location": "750 23rd Street, SouthArlington,Virginia22202",
     "address": null,
@@ -91,9 +13,9 @@
     "category": "other"
   },
   {
-    "id": "370b0fc47a72",
+    "id": "596cbd0576dc",
     "title": "DC Starlight Orchestra Plays Holiday Classics!",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "7:00pm - 8:00pm",
     "location": "2315 S Grant StArlington,Virginia22202",
     "address": null,
@@ -104,9 +26,9 @@
     "category": "other"
   },
   {
-    "id": "9cab9d833c1c",
+    "id": "e426fb946848",
     "title": "A Cozy Christmas Carol-Themed Evening",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "7:00pm - 8:00pm",
     "location": "2200 N Westmoreland StArlington,Virginia22213",
     "address": null,
@@ -117,9 +39,9 @@
     "category": "other"
   },
   {
-    "id": "197a7b443a70",
+    "id": "27a5c7cb021d",
     "title": "Arlington Concert Band Rings in the Season with Free Holiday Concert",
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "time": "7:30pm - 8:30pm",
     "location": "1301 N Stafford StArlington,Virginia22201",
     "address": null,
@@ -442,6 +364,19 @@
     "category": "other"
   },
   {
+    "id": "84fe4dccaeef",
+    "title": "Santa and Two \u2018Reindeer\u2019 Pups Deliver Holiday Food and Toys to AWLA",
+    "date": "2026-12-16",
+    "time": "1:00pm - 2:00pm",
+    "location": "2772 S. Arlington Mill Dr.Arlington ,Virginia22206",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/santa-and-two-reindeer-pups-deliver-holiday-food-and-toys-to-awla-101622/",
+    "category": "other"
+  },
+  {
     "id": "ecb06d9ec052",
     "title": "GEMS: Girls Empowered, Motivated & Strong | Ni\u00f1as Fuertes y Empoderadas",
     "date": "2026-12-16",
@@ -478,6 +413,19 @@
     "ageRange": "all ages",
     "cost": "Free",
     "url": "https://www.arlnow.com/events/community-gift-wrapping-28052/",
+    "category": "other"
+  },
+  {
+    "id": "7d685940bd4e",
+    "title": "AI & Entrepreneurship Networking Celebration",
+    "date": "2026-12-16",
+    "time": "6:00pm - 8:00pm",
+    "location": "1550-G Crystal DriveArlington,Virginia22202",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/ai-entrepreneurship-networking-celebration-101620/",
     "category": "other"
   },
   {
@@ -647,6 +595,58 @@
     "ageRange": "all ages",
     "cost": "Free",
     "url": "https://www.arlnow.com/events/girls-on-the-block-holiday-market-101587/",
+    "category": "other"
+  },
+  {
+    "id": "8957c13cbb3f",
+    "title": "First Baby? Connect with other New Moms!",
+    "date": "2026-12-19",
+    "time": "11:00am - 12:00pm",
+    "location": "Arlington, VA",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/first-baby-connect-with-other-new-moms-101427/",
+    "category": "other"
+  },
+  {
+    "id": "69c49db3ed4d",
+    "title": "Fiber Arts Series @ the Innovation Studio \u2014 Drop-in Crochet",
+    "date": "2026-12-19",
+    "time": "2:30pm - 4:00pm",
+    "location": "525 14th St SArlington,Virginia22202",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/fiber-arts-series-the-innovation-studio-drop-in-crochet-28518/",
+    "category": "other"
+  },
+  {
+    "id": "ad39517e00f3",
+    "title": "Let\u2019s Talk Books!",
+    "date": "2026-12-19",
+    "time": "2:30pm - 3:30pm",
+    "location": "300 South Kensington StArlington,Virginia22204",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/lets-talk-books-101544/",
+    "category": "other"
+  },
+  {
+    "id": "991c17377dd5",
+    "title": "Fire & Ice: Three Solo Skating Performances at Westpost Ice Rink",
+    "date": "2026-12-19",
+    "time": "6:00pm - 9:00pm",
+    "location": "1201 S. Joyce StreetArlington ,Virginia22202",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/fire-ice-three-solo-skating-performances-at-westpost-ice-rink-101356/",
     "category": "other"
   }
 ]
