@@ -1,84 +1,6 @@
 [
   {
-    "id": "c221bdcb66e3",
-    "title": "\u201cA Not So Silent Night\u201d \u2013 Christmas play",
-    "date": "2026-12-14",
-    "time": "11:00am - 12:00pm",
-    "location": "300 N Montague StArlington,Virginia22203",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/a-not-so-silent-night-christmas-play-101382/",
-    "category": "other"
-  },
-  {
-    "id": "9e97eb393b9e",
-    "title": "Joy! Christmas Cantata",
-    "date": "2026-12-14",
-    "time": "11:00am - 12:00pm",
-    "location": "3701 Lorcom LaneArlington,Virginia22207",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/joy-christmas-cantata-101383/",
-    "category": "other"
-  },
-  {
-    "id": "31ff4bb1818b",
-    "title": "23rd Annual Handel\u2019s Messiah Sing-Along at Fairlington UMC",
-    "date": "2026-12-14",
-    "time": "4:00pm - 6:00pm",
-    "location": "3900 King StreetAlexandria,Virginia22302",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/23rd-annual-handels-messiah-sing-along-at-fairlington-umc-100988/",
-    "category": "other"
-  },
-  {
-    "id": "eae3102811fd",
-    "title": "Sagittarius Party",
-    "date": "2026-12-14",
-    "time": "4:00pm - 7:00pm",
-    "location": "3550 Wilson BlvdArlington,Virginia22201",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/sagittarius-party-101146/",
-    "category": "other"
-  },
-  {
-    "id": "24b6ae956902",
-    "title": "Profs & Pints Northern Virginia: The Christmas Truce of 1914",
-    "date": "2026-12-14",
-    "time": "6:00pm - 8:30pm",
-    "location": "2010 Crystal DriveArlington,Virginia22202",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/profs-pints-northern-virginia-the-christmas-truce-of-1914-101324/",
-    "category": "other"
-  },
-  {
-    "id": "5e24d6fc4c0d",
-    "title": "Monday Mingle \u2013 BYO Craft Night",
-    "date": "2026-12-14",
-    "time": "6:00pm - 8:00pm",
-    "location": "2200 N Westmoreland StArlington,Virginia22213",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/monday-mingle-byo-craft-night-101399/",
-    "category": "other"
-  },
-  {
-    "id": "cdf8d8ffdea5",
+    "id": "ab43a2932b8a",
     "title": "After-Hours Sip & Shop with Pop-up Vendor Penguin Bean Designs",
     "date": "2026-12-15",
     "time": "5:00pm - 7:00pm",
@@ -91,7 +13,7 @@
     "category": "other"
   },
   {
-    "id": "1de19dcf7725",
+    "id": "3f600d85f9f0",
     "title": "Free Virtual Home Buying Workshop: Buy with Confidence",
     "date": "2026-12-15",
     "time": "6:30pm - 7:30pm",
@@ -364,6 +286,19 @@
     "category": "other"
   },
   {
+    "id": "4200836e8577",
+    "title": "Pike Sounds with Will Morales",
+    "date": "2026-12-19",
+    "time": "12:00pm - 2:00pm",
+    "location": "2597 Columbia PikeArlington,Virginia22204",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/pike-sounds-with-will-morales-101653/",
+    "category": "other"
+  },
+  {
     "id": "69c49db3ed4d",
     "title": "Fiber Arts Series @ the Innovation Studio \u2014 Drop-in Crochet",
     "date": "2026-12-19",
@@ -598,6 +533,19 @@
     "category": "other"
   },
   {
+    "id": "0f52596af8cf",
+    "title": "The NYE Ball At Clarendon Ballroom (Dec 31)",
+    "date": "2026-12-31",
+    "time": "8:00pm - 2:00am",
+    "location": "3185 Wilson BoulevardArlington,Virginia22201",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/the-nye-ball-at-clarendon-ballroom-dec-31-101650/",
+    "category": "other"
+  },
+  {
     "id": "1b02fe111c9b",
     "title": "End-of-Life Planning",
     "date": "2027-01-06",
@@ -647,6 +595,58 @@
     "ageRange": "all ages",
     "cost": "Free",
     "url": "https://www.arlnow.com/events/the-lightning-thief-the-percy-jackson-musical-encore-stage-studio-100007/",
+    "category": "other"
+  },
+  {
+    "id": "70aa8bce915c",
+    "title": "Pike Sounds with Don Zientara",
+    "date": "2027-01-09",
+    "time": "12:00pm - 2:00pm",
+    "location": "2597 Columbia PikeArlington,Virginia22204",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/pike-sounds-with-don-zientara-101654/",
+    "category": "other"
+  },
+  {
+    "id": "56ed31b8865c",
+    "title": "Wildlife Winter Warm-Up",
+    "date": "2027-01-09",
+    "time": "2:00pm - 3:30pm",
+    "location": "2845 N. Marcey RoadArlington,Virginia22207",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/wildlife-winter-warm-up-101496/",
+    "category": "other"
+  },
+  {
+    "id": "c40858251a48",
+    "title": "The Comedy Karaoke Trivia Funtime Show with Daphne London",
+    "date": "2027-01-09",
+    "time": "7:30pm - 9:30pm",
+    "location": "2010 Crystal DriveArlington,Virginia22202",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/the-comedy-karaoke-trivia-funtime-show-with-daphne-london-100928/",
+    "category": "other"
+  },
+  {
+    "id": "575c3a1a78dc",
+    "title": "Code Ninjas Arlington Presents: New Year NinjaFest! (January 10)",
+    "date": "2027-01-10",
+    "time": "1:00pm - 4:00pm",
+    "location": "2499 North Harrison Street, LL-3Arlington,Virginia22207",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/code-ninjas-arlington-presents-new-year-ninjafest-january-10-101639/",
     "category": "other"
   }
 ]
