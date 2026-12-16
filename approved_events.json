@@ -1,32 +1,6 @@
 [
   {
-    "id": "ab43a2932b8a",
-    "title": "After-Hours Sip & Shop with Pop-up Vendor Penguin Bean Designs",
-    "date": "2026-12-16",
-    "time": "5:00pm - 7:00pm",
-    "location": "2200 N Westmoreland StArlington,Virginia22213",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/after-hours-sip-shop-with-pop-up-vendor-penguin-bean-designs-101401/",
-    "category": "other"
-  },
-  {
-    "id": "3f600d85f9f0",
-    "title": "Free Virtual Home Buying Workshop: Buy with Confidence",
-    "date": "2026-12-16",
-    "time": "6:30pm - 7:30pm",
-    "location": "Arlington, VA",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/free-virtual-home-buying-workshop-buy-with-confidence-100982/",
-    "category": "other"
-  },
-  {
-    "id": "c925b6e16ef8",
+    "id": "39e505a4abb7",
     "title": "The Pike \u2013 Lunch Club at Dama",
     "date": "2026-12-16",
     "time": "12:00pm - 1:30pm",
@@ -39,7 +13,7 @@
     "category": "other"
   },
   {
-    "id": "84fe4dccaeef",
+    "id": "050950e40f94",
     "title": "Santa and Two \u2018Reindeer\u2019 Pups Deliver Holiday Food and Toys to AWLA",
     "date": "2026-12-16",
     "time": "1:00pm - 2:00pm",
@@ -52,7 +26,7 @@
     "category": "other"
   },
   {
-    "id": "ecb06d9ec052",
+    "id": "5ed000dde825",
     "title": "GEMS: Girls Empowered, Motivated & Strong | Ni\u00f1as Fuertes y Empoderadas",
     "date": "2026-12-16",
     "time": "4:30pm - 5:30pm",
@@ -65,7 +39,7 @@
     "category": "other"
   },
   {
-    "id": "b3ad63fa35f9",
+    "id": "860c30c2db29",
     "title": "Holiday Etiquette for Young Ladies and Gentlemen (Grades K-4)",
     "date": "2026-12-16",
     "time": "4:30pm - 6:00pm",
@@ -78,7 +52,7 @@
     "category": "other"
   },
   {
-    "id": "3e7a79b7f290",
+    "id": "8ff62d5af09f",
     "title": "Community Gift Wrapping",
     "date": "2026-12-16",
     "time": "5:00pm - 6:00pm",
@@ -91,7 +65,7 @@
     "category": "other"
   },
   {
-    "id": "7d685940bd4e",
+    "id": "76290e854af7",
     "title": "AI & Entrepreneurship Networking Celebration",
     "date": "2026-12-16",
     "time": "6:00pm - 8:00pm",
@@ -257,19 +231,6 @@
     "ageRange": "all ages",
     "cost": "Free",
     "url": "https://www.arlnow.com/events/barcroft-apartments-artisan-fair-feria-artesanal-de-barcroft-apartments-101449/",
-    "category": "other"
-  },
-  {
-    "id": "51e20f66337a",
-    "title": "Girls on the Block Holiday Market",
-    "date": "2026-12-19",
-    "time": "10:00am - 2:00pm",
-    "location": "5314 Second St NArlington,Virginia22203",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/girls-on-the-block-holiday-market-101587/",
     "category": "other"
   },
   {
@@ -452,6 +413,19 @@
     "ageRange": "all ages",
     "cost": "Free",
     "url": "https://www.arlnow.com/events/winter-break-workshop-arts-crafts-k-2nd-3-5th-at-art-house-7-28017/",
+    "category": "other"
+  },
+  {
+    "id": "86a0a812d121",
+    "title": "Laser Shows at the Arlington Planetarium",
+    "date": "2026-12-23",
+    "time": "6:00pm - 9:30pm",
+    "location": "1426 N Quincy StreetArlington,Virginia22207",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/laser-shows-at-the-arlington-planetarium-101676/",
     "category": "other"
   },
   {
@@ -647,6 +621,32 @@
     "ageRange": "all ages",
     "cost": "Free",
     "url": "https://www.arlnow.com/events/the-comedy-karaoke-trivia-funtime-show-with-daphne-london-100928/",
+    "category": "other"
+  },
+  {
+    "id": "575c3a1a78dc",
+    "title": "Code Ninjas Arlington Presents: New Year NinjaFest! (January 10)",
+    "date": "2027-01-10",
+    "time": "1:00pm - 4:00pm",
+    "location": "2499 North Harrison Street, LL-3Arlington,Virginia22207",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/code-ninjas-arlington-presents-new-year-ninjafest-january-10-101639/",
+    "category": "other"
+  },
+  {
+    "id": "bf94f1d02988",
+    "title": "Profs & Pints Northern Virginia: Spirits Around the Place",
+    "date": "2027-01-10",
+    "time": "6:00pm - 8:30pm",
+    "location": "2010 Crystal DriveArlington,Virginia22202",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/profs-pints-northern-virginia-spirits-around-the-place-101638/",
     "category": "other"
   }
 ]
