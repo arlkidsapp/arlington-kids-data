@@ -2,7 +2,7 @@
   {
     "id": "ab43a2932b8a",
     "title": "After-Hours Sip & Shop with Pop-up Vendor Penguin Bean Designs",
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "time": "5:00pm - 7:00pm",
     "location": "2200 N Westmoreland StArlington,Virginia22213",
     "address": null,
@@ -15,7 +15,7 @@
   {
     "id": "3f600d85f9f0",
     "title": "Free Virtual Home Buying Workshop: Buy with Confidence",
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "time": "6:30pm - 7:30pm",
     "location": "Arlington, VA",
     "address": null,
@@ -403,6 +403,19 @@
     "category": "other"
   },
   {
+    "id": "f4786833791f",
+    "title": "Assembly 2026 Tour",
+    "date": "2026-12-20",
+    "time": "1:00pm - 2:00pm",
+    "location": "3550 Wilson BlvdArlington,Virginia22201",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/assembly-2026-tour-101669/",
+    "category": "other"
+  },
+  {
     "id": "b1d9f7563d6b",
     "title": "Learn to Letterbox: Winter Holiday Edition",
     "date": "2026-12-20",
@@ -634,19 +647,6 @@
     "ageRange": "all ages",
     "cost": "Free",
     "url": "https://www.arlnow.com/events/the-comedy-karaoke-trivia-funtime-show-with-daphne-london-100928/",
-    "category": "other"
-  },
-  {
-    "id": "575c3a1a78dc",
-    "title": "Code Ninjas Arlington Presents: New Year NinjaFest! (January 10)",
-    "date": "2027-01-10",
-    "time": "1:00pm - 4:00pm",
-    "location": "2499 North Harrison Street, LL-3Arlington,Virginia22207",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/code-ninjas-arlington-presents-new-year-ninjafest-january-10-101639/",
     "category": "other"
   }
 ]
