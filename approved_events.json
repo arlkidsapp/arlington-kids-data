@@ -1,84 +1,6 @@
 [
   {
-    "id": "39e505a4abb7",
-    "title": "The Pike \u2013 Lunch Club at Dama",
-    "date": "2026-12-16",
-    "time": "12:00pm - 1:30pm",
-    "location": "1505 Columbia PikeArlington,Virginia22204",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/the-pike-lunch-club-at-dama-100585/",
-    "category": "other"
-  },
-  {
-    "id": "050950e40f94",
-    "title": "Santa and Two \u2018Reindeer\u2019 Pups Deliver Holiday Food and Toys to AWLA",
-    "date": "2026-12-16",
-    "time": "1:00pm - 2:00pm",
-    "location": "2772 S. Arlington Mill Dr.Arlington ,Virginia22206",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/santa-and-two-reindeer-pups-deliver-holiday-food-and-toys-to-awla-101622/",
-    "category": "other"
-  },
-  {
-    "id": "5ed000dde825",
-    "title": "GEMS: Girls Empowered, Motivated & Strong | Ni\u00f1as Fuertes y Empoderadas",
-    "date": "2026-12-16",
-    "time": "4:30pm - 5:30pm",
-    "location": "1120 S George Mason DrArlington ,Virginia22204",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/gems-girls-empowered-motivated-strong-ninas-fuertes-y-empoderadas-101441/",
-    "category": "other"
-  },
-  {
-    "id": "860c30c2db29",
-    "title": "Holiday Etiquette for Young Ladies and Gentlemen (Grades K-4)",
-    "date": "2026-12-16",
-    "time": "4:30pm - 6:00pm",
-    "location": "2411 N 24th StArlington,Virginia22207",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/holiday-etiquette-for-young-ladies-and-gentlemen-grades-k-4-101450/",
-    "category": "other"
-  },
-  {
-    "id": "8ff62d5af09f",
-    "title": "Community Gift Wrapping",
-    "date": "2026-12-16",
-    "time": "5:00pm - 6:00pm",
-    "location": "909 S Dinwiddie St 3rd FloorArlington,Virginia22204",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/community-gift-wrapping-28052/",
-    "category": "other"
-  },
-  {
-    "id": "76290e854af7",
-    "title": "AI & Entrepreneurship Networking Celebration",
-    "date": "2026-12-16",
-    "time": "6:00pm - 8:00pm",
-    "location": "1550-G Crystal DriveArlington,Virginia22202",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/ai-entrepreneurship-networking-celebration-101620/",
-    "category": "other"
-  },
-  {
-    "id": "a371292da22e",
+    "id": "3abd2427ca91",
     "title": "Arlington Concert Orchestra: Triumph of Joy!",
     "date": "2026-12-17",
     "time": "7:00am - 8:15pm",
@@ -91,7 +13,7 @@
     "category": "other"
   },
   {
-    "id": "b8b8d7d55501",
+    "id": "cb2173a4f4b5",
     "title": "Registered Nurse Open House at VHC Health!",
     "date": "2026-12-17",
     "time": "4:15pm - 6:30pm",
@@ -104,7 +26,7 @@
     "category": "other"
   },
   {
-    "id": "757a4f2ee2e9",
+    "id": "c9b74db0a7e3",
     "title": "MoCA on the Move: Super Size Snowflakes",
     "date": "2026-12-17",
     "time": "5:00pm - 7:00pm",
@@ -117,7 +39,7 @@
     "category": "other"
   },
   {
-    "id": "a0e2267684e2",
+    "id": "142d91a4eebc",
     "title": "Cybersecurity 101",
     "date": "2026-12-17",
     "time": "6:30pm - 7:30pm",
@@ -130,7 +52,7 @@
     "category": "other"
   },
   {
-    "id": "698e067f87df",
+    "id": "0b9262767298",
     "title": "Art Night: Cross Stitch an Ornament, BYOB at Art House 7",
     "date": "2026-12-17",
     "time": "7:00pm - 9:00pm",
@@ -143,7 +65,7 @@
     "category": "other"
   },
   {
-    "id": "d294827fe03e",
+    "id": "a8e123279bf6",
     "title": "Arlington Community Chorus Winter Concert",
     "date": "2026-12-17",
     "time": "7:30pm - 9:00pm",
@@ -231,6 +153,19 @@
     "ageRange": "all ages",
     "cost": "Free",
     "url": "https://www.arlnow.com/events/barcroft-apartments-artisan-fair-feria-artesanal-de-barcroft-apartments-101449/",
+    "category": "other"
+  },
+  {
+    "id": "51e20f66337a",
+    "title": "Girls on the Block Holiday Market",
+    "date": "2026-12-19",
+    "time": "10:00am - 2:00pm",
+    "location": "5314 Second St NArlington,Virginia22203",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/girls-on-the-block-holiday-market-101690/",
     "category": "other"
   },
   {
@@ -322,6 +257,19 @@
     "ageRange": "all ages",
     "cost": "Free",
     "url": "https://www.arlnow.com/events/whispers-of-the-solstice-an-evening-of-quiet-reflection-by-9th-street-quartet-101615/",
+    "category": "other"
+  },
+  {
+    "id": "c7686290ad73",
+    "title": "Holiday Improv Show",
+    "date": "2026-12-19",
+    "time": "7:30pm - 9:00pm",
+    "location": "2116 19th St NArlington,Virginia22201",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/holiday-improv-show-101684/",
     "category": "other"
   },
   {
@@ -647,6 +595,58 @@
     "ageRange": "all ages",
     "cost": "Free",
     "url": "https://www.arlnow.com/events/profs-pints-northern-virginia-spirits-around-the-place-101638/",
+    "category": "other"
+  },
+  {
+    "id": "6694d095fb7e",
+    "title": "Heart Centered Meditation",
+    "date": "2027-01-11",
+    "time": "4:00pm - 5:00pm",
+    "location": "4001 9th Street N, Suite 230Arlington,Virginia22203",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/heart-centered-meditation-101681/",
+    "category": "other"
+  },
+  {
+    "id": "5aeca1946cd5",
+    "title": "Free Virtual Home Buying Workshop: Buy with Confidence",
+    "date": "2027-01-13",
+    "time": "6:30pm - 7:30pm",
+    "location": "Arlington, VA",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/free-virtual-home-buying-workshop-buy-with-confidence-101570/",
+    "category": "other"
+  },
+  {
+    "id": "046a02699ee9",
+    "title": "Preserving the past through oral history",
+    "date": "2027-01-14",
+    "time": "6:30pm - 8:00pm",
+    "location": "2807 North Glebe RoadArlington,Virginia22207",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/preserving-the-past-through-oral-history-101600/",
+    "category": "other"
+  },
+  {
+    "id": "8814b47ebee6",
+    "title": "Career Spotlight: Theatrical Stage Employees",
+    "date": "2027-01-16",
+    "time": "2:00pm - 3:00pm",
+    "location": "2190 North Military RdArlington,Virginia22207",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/career-spotlight-theatrical-stage-employees-101503/",
     "category": "other"
   }
 ]
