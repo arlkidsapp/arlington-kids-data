@@ -1,84 +1,6 @@
 [
   {
-    "id": "3abd2427ca91",
-    "title": "Arlington Concert Orchestra: Triumph of Joy!",
-    "date": "2026-12-17",
-    "time": "7:00am - 8:15pm",
-    "location": "1301 Stafford StreetArlington,Virginia22201",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/arlington-concert-orchestra-triumph-of-joy-101545/",
-    "category": "other"
-  },
-  {
-    "id": "cb2173a4f4b5",
-    "title": "Registered Nurse Open House at VHC Health!",
-    "date": "2026-12-17",
-    "time": "4:15pm - 6:30pm",
-    "location": "1701 N. George Mason DriveArlington,Virginia22205",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/registered-nurse-open-house-at-vhc-health-101534/",
-    "category": "other"
-  },
-  {
-    "id": "c9b74db0a7e3",
-    "title": "MoCA on the Move: Super Size Snowflakes",
-    "date": "2026-12-17",
-    "time": "5:00pm - 7:00pm",
-    "location": "525 14th St SArlington,Virginia22202",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/moca-on-the-move-super-size-snowflakes-100362/",
-    "category": "other"
-  },
-  {
-    "id": "142d91a4eebc",
-    "title": "Cybersecurity 101",
-    "date": "2026-12-17",
-    "time": "6:30pm - 7:30pm",
-    "location": "816 South Walter Reed DriveArlington,Virginia22204",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/cybersecurity-101-101543/",
-    "category": "other"
-  },
-  {
-    "id": "0b9262767298",
-    "title": "Art Night: Cross Stitch an Ornament, BYOB at Art House 7",
-    "date": "2026-12-17",
-    "time": "7:00pm - 9:00pm",
-    "location": "5537 Langston Blvd.Arlington,Virginia22207",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/art-night-cross-stitch-an-ornament-byob-at-art-house-7-27674/",
-    "category": "other"
-  },
-  {
-    "id": "a8e123279bf6",
-    "title": "Arlington Community Chorus Winter Concert",
-    "date": "2026-12-17",
-    "time": "7:30pm - 9:00pm",
-    "location": "5200 Yorktown Blvd.Arlington,Virginia22207",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/arlington-community-chorus-winter-concert-101473/",
-    "category": "other"
-  },
-  {
-    "id": "28fd1ee015bb",
+    "id": "07907600cf8a",
     "title": "Artisan Fair \u2013 Vendors Wanted | Feria de Artesan\u00edas \u2013 \u00a1Buscamos Vendedores!",
     "date": "2026-12-18",
     "time": "9:30am - 2:30pm",
@@ -91,7 +13,7 @@
     "category": "other"
   },
   {
-    "id": "1489bee2314b",
+    "id": "298059ce6d24",
     "title": "Tour of New South, Ground Truth: Assembly 2026",
     "date": "2026-12-18",
     "time": "12:00pm - 1:00pm",
@@ -104,7 +26,7 @@
     "category": "other"
   },
   {
-    "id": "151434d61328",
+    "id": "577b8d788a39",
     "title": "Photo With Santa at Barcroft Apartments | Foto con Santa en Barcroft Apartments",
     "date": "2026-12-18",
     "time": "4:00pm - 6:00pm",
@@ -494,6 +416,19 @@
     "category": "other"
   },
   {
+    "id": "218cc6102906",
+    "title": "Catholic Information Meetings (Wednesdays at 7:30pm)",
+    "date": "2027-01-06",
+    "time": "7:30pm - 9:00pm",
+    "location": "2024 N Randolph StArlington,Virginia22207",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/catholic-information-meetings-wednesdays-at-730pm-101709/",
+    "category": "other"
+  },
+  {
     "id": "a71073cf948f",
     "title": "A Cultivated Death with Author Ellen Crosby",
     "date": "2027-01-07",
@@ -647,6 +582,71 @@
     "ageRange": "all ages",
     "cost": "Free",
     "url": "https://www.arlnow.com/events/career-spotlight-theatrical-stage-employees-101503/",
+    "category": "other"
+  },
+  {
+    "id": "32ce2f2b5b97",
+    "title": "Meditation in the Galleries",
+    "date": "2027-01-17",
+    "time": "12:30pm - 1:00pm",
+    "location": "3550 Wilson BlvdArlington,Virginia22201",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/meditation-in-the-galleries-100864/",
+    "category": "other"
+  },
+  {
+    "id": "2973bcc96b88",
+    "title": "Assembly 2026 Tour",
+    "date": "2027-01-17",
+    "time": "1:00pm - 2:00pm",
+    "location": "3550 Wilson BlvdArlington,Virginia22201",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/assembly-2026-tour-101670/",
+    "category": "other"
+  },
+  {
+    "id": "496710906a81",
+    "title": "Pike Sounds with 40 Miles Home",
+    "date": "2027-01-23",
+    "time": "12:00pm - 2:00pm",
+    "location": "2597 Columbia PikeArlington,Virginia22204",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/pike-sounds-with-40-miles-home-101655/",
+    "category": "other"
+  },
+  {
+    "id": "9f2964a6fd32",
+    "title": "A Conversation with Local Author Natalie Davis",
+    "date": "2027-01-23",
+    "time": "1:00pm - 4:00pm",
+    "location": "112 W. Broad StreetFalls Church,Virginia22046",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/a-conversation-with-local-author-natalie-davis-101298/",
+    "category": "other"
+  },
+  {
+    "id": "c2f514ecb466",
+    "title": "Skulls and Bones",
+    "date": "2027-01-23",
+    "time": "2:00pm - 3:30pm",
+    "location": "2845 N. Marcey RoadArlington,Virginia22207",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/skulls-and-bones-101497/",
     "category": "other"
   }
 ]
