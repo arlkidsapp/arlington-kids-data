@@ -1,57 +1,5 @@
 [
   {
-    "id": "6e818e74d801",
-    "title": "Meditation in the Galleries",
-    "date": "2026-12-20",
-    "time": "12:30pm - 1:00pm",
-    "location": "3550 Wilson BlvdArlington,Virginia22201",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/meditation-in-the-galleries-100863/",
-    "category": "other"
-  },
-  {
-    "id": "a56b20662037",
-    "title": "Assembly 2026 Tour",
-    "date": "2026-12-20",
-    "time": "1:00pm - 2:00pm",
-    "location": "3550 Wilson BlvdArlington,Virginia22201",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/assembly-2026-tour-101669/",
-    "category": "other"
-  },
-  {
-    "id": "74ce148e5b0a",
-    "title": "Learn to Letterbox: Winter Holiday Edition",
-    "date": "2026-12-20",
-    "time": "2:00pm - 3:30pm",
-    "location": "2845 N. Marcey RoadArlington,Virginia22207",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/learn-to-letterbox-winter-holiday-edition-101495/",
-    "category": "other"
-  },
-  {
-    "id": "49421ed4b7d0",
-    "title": "Festival of Christmas Lessons and Carols",
-    "date": "2026-12-20",
-    "time": "4:00pm - 5:30pm",
-    "location": "915 N Oakland StreetArlington,Virginia22203",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/festival-of-christmas-lessons-and-carols-101540/",
-    "category": "other"
-  },
-  {
     "id": "2899ee77ba74",
     "title": "Winter Break Workshop \u2013 Arts & Crafts (k-2nd & 3-5th) at Art House 7",
     "date": "2026-12-23",
@@ -325,6 +273,19 @@
     "category": "other"
   },
   {
+    "id": "b377718843f1",
+    "title": "A 6-Week Journey Into Mindfulness",
+    "date": "2027-01-12",
+    "time": "6:30pm - 7:45pm",
+    "location": "4001 9th Street N, Suite 230Arlington,Virginia22203",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/a-6-week-journey-into-mindfulness-101739/",
+    "category": "other"
+  },
+  {
     "id": "5aeca1946cd5",
     "title": "Free Virtual Home Buying Workshop: Buy with Confidence",
     "date": "2027-01-13",
@@ -390,6 +351,19 @@
     "category": "other"
   },
   {
+    "id": "a968b470fa0f",
+    "title": "Profs & Pints Northern Virginia: Psychedelics and Creativity",
+    "date": "2027-01-17",
+    "time": "6:00pm - 8:30pm",
+    "location": "2010 Crystal DriveArlington,Virginia22202",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/profs-pints-northern-virginia-psychedelics-and-creativity-101734/",
+    "category": "other"
+  },
+  {
     "id": "3cc6394bfd8d",
     "title": "Last Call! Winter Extended Hours",
     "date": "2027-01-21",
@@ -446,7 +420,7 @@
     "title": "Barre3 Arlington at GMU",
     "date": "2027-01-26",
     "time": "12:00pm - 12:45pm",
-    "location": "3401 Fairfax Dr.Arlington,Virginia22201",
+    "location": "3401 Fairfax Dr., Suite 2500Arlington,Virginia22201",
     "address": null,
     "description": "No description available",
     "ageRange": "all ages",
@@ -465,6 +439,19 @@
     "ageRange": "all ages",
     "cost": "Free",
     "url": "https://www.arlnow.com/events/knit-kindness-101716/",
+    "category": "other"
+  },
+  {
+    "id": "806f1aede415",
+    "title": "Sound Bath with Gem Soul Healing",
+    "date": "2027-01-26",
+    "time": "6:00pm - 7:00pm",
+    "location": "3401 Fairfax Dr., Suite 2500Arlington,Virginia22201",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/sound-bath-with-gem-soul-healing-101740/",
     "category": "other"
   },
   {
@@ -647,6 +634,19 @@
     "ageRange": "all ages",
     "cost": "Free",
     "url": "https://www.arlnow.com/events/powerpoint-party-101723/",
+    "category": "other"
+  },
+  {
+    "id": "a00de42cad98",
+    "title": "Rosslyn Lunar New Year Celebration",
+    "date": "2027-02-03",
+    "time": "5:00pm - 7:00pm",
+    "location": "1800 N. Lynn St.Arlington,Virginia22209",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/rosslyn-lunar-new-year-celebration-101746/",
     "category": "other"
   }
 ]
