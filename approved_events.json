@@ -1,32 +1,6 @@
 [
   {
-    "id": "567892a0a86a",
-    "title": "Winter Break Workshop \u2013 Arts & Crafts (k-2nd & 3-5th) at Art House 7",
-    "date": "2026-12-23",
-    "time": "10:00am - 1:00pm",
-    "location": "5537 Langston Blvd.Arlington,Virginia22207",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/winter-break-workshop-arts-crafts-k-2nd-3-5th-at-art-house-7-28017/",
-    "category": "other"
-  },
-  {
-    "id": "661c76deba22",
-    "title": "Laser Shows at the Arlington Planetarium",
-    "date": "2026-12-23",
-    "time": "6:00pm - 9:30pm",
-    "location": "1426 N Quincy StreetArlington,Virginia22207",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/laser-shows-at-the-arlington-planetarium-101676/",
-    "category": "other"
-  },
-  {
-    "id": "2bc0509a1c68",
+    "id": "6419103f5ea7",
     "title": "Neighborhood Santa\u2019s mailbox",
     "date": "2026-12-24",
     "time": "12:01am - 12:01am",
@@ -39,7 +13,7 @@
     "category": "other"
   },
   {
-    "id": "ba69c2c3ee83",
+    "id": "15d7d4ec4bfe",
     "title": "Christmas Eve Services at Grace Community Church",
     "date": "2026-12-24",
     "time": "3:30pm - 5:30pm",
@@ -52,7 +26,7 @@
     "category": "other"
   },
   {
-    "id": "dd22752e7e8b",
+    "id": "8aad4cb3bf60",
     "title": "Christmas Eve Services",
     "date": "2026-12-24",
     "time": "4:00pm - 11:00pm",
@@ -65,7 +39,7 @@
     "category": "other"
   },
   {
-    "id": "5578b9d7b3f7",
+    "id": "92fe33202bc6",
     "title": "Christmas Eve 4:00 pm Worship Service with a Children\u2019s Nativity Story",
     "date": "2026-12-24",
     "time": "4:00pm - 5:15pm",
@@ -78,7 +52,7 @@
     "category": "other"
   },
   {
-    "id": "5b96a550e4dd",
+    "id": "c60e94ae0f82",
     "title": "Christmas Eve at Saint Peter\u2019s Episcopal Church",
     "date": "2026-12-24",
     "time": "4:00pm - 5:00pm",
@@ -88,6 +62,19 @@
     "ageRange": "all ages",
     "cost": "Free",
     "url": "https://www.arlnow.com/events/christmas-eve-at-saint-peters-episcopal-church-101641/",
+    "category": "other"
+  },
+  {
+    "id": "808174096da1",
+    "title": "Lessons & Carols at Christ Church",
+    "date": "2026-12-24",
+    "time": "6:00pm - 7:00pm",
+    "location": "3020 N Pershing DrArlington,Virginia22201",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/lessons-carols-at-christ-church-101791/",
     "category": "other"
   },
   {
@@ -647,6 +634,19 @@
     "ageRange": "all ages",
     "cost": "Free",
     "url": "https://www.arlnow.com/events/jazz-in-january-with-sendy-brown-101596/",
+    "category": "other"
+  },
+  {
+    "id": "e5be3eb0c6b3",
+    "title": "PWHL Watch Party: Tampa Takeover Tour",
+    "date": "2027-01-31",
+    "time": "1:00pm - 3:00pm",
+    "location": "5849 Washington BoulevardArlington,Virginia22205",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/pwhl-watch-party-tampa-takeover-tour-101754/",
     "category": "other"
   }
 ]
