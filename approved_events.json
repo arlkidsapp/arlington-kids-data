@@ -1,18 +1,5 @@
 [
   {
-    "id": "8aad4cb3bf60",
-    "title": "Christmas Eve Services",
-    "date": "2026-12-25",
-    "time": "4:00pm - 11:00pm",
-    "location": "4250 North Glebe RoadArlington,Virginia22207",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/christmas-eve-services-101556/",
-    "category": "other"
-  },
-  {
     "id": "54652c3e8c05",
     "title": "Reboot Hour: Free Drop-Off to Give Old Phones and Laptops a Second Life",
     "date": "2026-12-28",
@@ -647,6 +634,19 @@
     "ageRange": "all ages",
     "cost": "Free",
     "url": "https://www.arlnow.com/events/mending-with-art-on-the-mend-crafts-101725/",
+    "category": "other"
+  },
+  {
+    "id": "2ad3d7ac6999",
+    "title": "Tai Chi with Mason Recreation",
+    "date": "2027-02-04",
+    "time": "12:00pm - 1:00pm",
+    "location": "3401 Fairfax Dr., Suite 2500Arlington,Virginia22201",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/tai-chi-with-mason-recreation-101727/",
     "category": "other"
   }
 ]
