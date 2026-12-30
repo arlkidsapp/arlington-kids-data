@@ -1,5 +1,18 @@
 [
   {
+    "id": "ef51e82d2fd8",
+    "title": "Watch Night Falls Church \u2013 New Years Eve Celebration",
+    "date": "2026-12-31",
+    "time": "7:00pm - 12:00am",
+    "location": "100 Broad StreetFalls Church,Virginia22046",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/watch-night-falls-church-new-years-eve-celebration-101846/",
+    "category": "other"
+  },
+  {
     "id": "0f52596af8cf",
     "title": "The NYE Ball At Clarendon Ballroom (Dec 31)",
     "date": "2026-12-31",
@@ -10,6 +23,19 @@
     "ageRange": "all ages",
     "cost": "Free",
     "url": "https://www.arlnow.com/events/the-nye-ball-at-clarendon-ballroom-dec-31-101650/",
+    "category": "other"
+  },
+  {
+    "id": "336b6c1e4867",
+    "title": "Welcome the New Congress to DC!",
+    "date": "2027-01-03",
+    "time": "12:30pm - 4:00pm",
+    "location": "2001 N Sycamore StreetArlington,Virginia22205",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/welcome-the-new-congress-to-dc-101869/",
     "category": "other"
   },
   {
@@ -117,6 +143,19 @@
     "category": "other"
   },
   {
+    "id": "a23449667256",
+    "title": "Intro to Medical Ethics for Pre-Med & Pre-Health Students",
+    "date": "2027-01-09",
+    "time": "2:00pm - 4:00pm",
+    "location": "4200 Campbell AvenueArlington,Virginia22206",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/intro-to-medical-ethics-for-pre-med-pre-health-students-101870/",
+    "category": "other"
+  },
+  {
     "id": "c40858251a48",
     "title": "The Comedy Karaoke Trivia Funtime Show with Daphne London",
     "date": "2027-01-09",
@@ -205,6 +244,19 @@
     "ageRange": "all ages",
     "cost": "Free",
     "url": "https://www.arlnow.com/events/heart-centered-meditation-101681/",
+    "category": "other"
+  },
+  {
+    "id": "55bd306b93a6",
+    "title": "The Checklist Club: A Get-It-Done Social Hour",
+    "date": "2027-01-12",
+    "time": "6:00pm - 7:30pm",
+    "location": "2100 Clarendon BlvdArlington,Virginia22201",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/the-checklist-club-a-get-it-done-social-hour-101874/",
     "category": "other"
   },
   {
@@ -387,6 +439,19 @@
     "ageRange": "all ages",
     "cost": "Free",
     "url": "https://www.arlnow.com/events/unrivaled-doubleheader-watch-party-101753/",
+    "category": "other"
+  },
+  {
+    "id": "ec734a6c7d7b",
+    "title": "Profs & Pints Northern Virginia: Emotional Literacy",
+    "date": "2027-01-24",
+    "time": "6:00pm - 8:30pm",
+    "location": "2010 Crystal DriveArlington,Virginia22202",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/profs-pints-northern-virginia-emotional-literacy-101839/",
     "category": "other"
   },
   {
@@ -582,71 +647,6 @@
     "ageRange": "all ages",
     "cost": "Free",
     "url": "https://www.arlnow.com/events/barre3-arlington-at-gmu-101718/",
-    "category": "other"
-  },
-  {
-    "id": "11ad42aaa4da",
-    "title": "Knit Kindness",
-    "date": "2027-02-02",
-    "time": "3:00pm - 4:30pm",
-    "location": "3401 Fairfax Dr., Suite 2500Arlington,Virginia22201",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/knit-kindness-101717/",
-    "category": "other"
-  },
-  {
-    "id": "0595c5334949",
-    "title": "Storytime with Mason Life",
-    "date": "2027-02-03",
-    "time": "10:30am - 11:15am",
-    "location": "3401 Fairfax Dr., Suite 2500Arlington,Virginia22201",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/storytime-with-mason-life-101721/",
-    "category": "other"
-  },
-  {
-    "id": "568a89953d01",
-    "title": "PowerPoint Party",
-    "date": "2027-02-03",
-    "time": "2:30pm - 3:30pm",
-    "location": "3401 Fairfax Dr., Suite 2500Arlington,Virginia22201",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/powerpoint-party-101723/",
-    "category": "other"
-  },
-  {
-    "id": "a00de42cad98",
-    "title": "Rosslyn Lunar New Year Celebration",
-    "date": "2027-02-03",
-    "time": "5:00pm - 7:00pm",
-    "location": "1800 N. Lynn St.Arlington,Virginia22209",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/rosslyn-lunar-new-year-celebration-101746/",
-    "category": "other"
-  },
-  {
-    "id": "cab37dc27029",
-    "title": "Mending with Art on the Mend & Crafts",
-    "date": "2027-02-03",
-    "time": "6:00pm - 7:00pm",
-    "location": "3401 Fairfax Dr., Suite 2500Arlington,Virginia22201",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/mending-with-art-on-the-mend-crafts-101725/",
     "category": "other"
   }
 ]
