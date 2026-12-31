@@ -1,6 +1,6 @@
 [
   {
-    "id": "ef51e82d2fd8",
+    "id": "55bd54094d4c",
     "title": "Watch Night Falls Church \u2013 New Years Eve Celebration",
     "date": "2026-12-31",
     "time": "7:00pm - 12:00am",
@@ -13,7 +13,7 @@
     "category": "other"
   },
   {
-    "id": "0f52596af8cf",
+    "id": "11a465da2e35",
     "title": "The NYE Ball At Clarendon Ballroom (Dec 31)",
     "date": "2026-12-31",
     "time": "8:00pm - 2:00am",
@@ -286,6 +286,19 @@
     "category": "other"
   },
   {
+    "id": "794ad6a7991c",
+    "title": "Comedy for a Cause: An Evening of Dinner, Laughter and Hope",
+    "date": "2027-01-13",
+    "time": "6:30pm - 8:30pm",
+    "location": "2300 Wilson BoulevardArlington,Virginia22201",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/comedy-for-a-cause-an-evening-of-dinner-laughter-and-hope-101876/",
+    "category": "other"
+  },
+  {
     "id": "046a02699ee9",
     "title": "Preserving the past through oral history",
     "date": "2027-01-14",
@@ -520,6 +533,19 @@
     "category": "other"
   },
   {
+    "id": "458c4e186fa9",
+    "title": "Until Help Arrives Training",
+    "date": "2027-01-27",
+    "time": "5:30pm - 8:30pm",
+    "location": "300 N Park DriveArlington,Virginia22203",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/until-help-arrives-training-101880/",
+    "category": "other"
+  },
+  {
     "id": "4d724bbe9745",
     "title": "Mending with Art on the Mend & Crafts",
     "date": "2027-01-27",
@@ -572,6 +598,19 @@
     "category": "other"
   },
   {
+    "id": "ac809632cd8f",
+    "title": "Creating a Well-Planned Life",
+    "date": "2027-01-28",
+    "time": "6:30pm - 7:30pm",
+    "location": "816 South Walter Reed DrArlington,Virginia22204",
+    "address": null,
+    "description": "No description available",
+    "ageRange": "all ages",
+    "cost": "Free",
+    "url": "https://www.arlnow.com/events/creating-a-well-planned-life-101881/",
+    "category": "other"
+  },
+  {
     "id": "c668d1a8fbcd",
     "title": "Novel Debut THE PROMISE with Peter Arzberger",
     "date": "2027-01-28",
@@ -608,45 +647,6 @@
     "ageRange": "all ages",
     "cost": "Free",
     "url": "https://www.arlnow.com/events/winter-nature-journaling-101498/",
-    "category": "other"
-  },
-  {
-    "id": "9f36fa71f9b6",
-    "title": "Jazz in January with Sendy Brown",
-    "date": "2027-01-30",
-    "time": "5:00pm - 6:00pm",
-    "location": "711 Princess StAlexandria,Virginia22314",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/jazz-in-january-with-sendy-brown-101596/",
-    "category": "other"
-  },
-  {
-    "id": "e5be3eb0c6b3",
-    "title": "PWHL Watch Party: Tampa Takeover Tour",
-    "date": "2027-01-31",
-    "time": "1:00pm - 3:00pm",
-    "location": "5849 Washington BoulevardArlington,Virginia22205",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/pwhl-watch-party-tampa-takeover-tour-101754/",
-    "category": "other"
-  },
-  {
-    "id": "9feef5d867a7",
-    "title": "Barre3 Arlington at GMU",
-    "date": "2027-02-02",
-    "time": "12:00pm - 12:45pm",
-    "location": "3401 Fairfax Dr., Suite 2500Arlington,Virginia22201",
-    "address": null,
-    "description": "No description available",
-    "ageRange": "all ages",
-    "cost": "Free",
-    "url": "https://www.arlnow.com/events/barre3-arlington-at-gmu-101718/",
     "category": "other"
   }
 ]
